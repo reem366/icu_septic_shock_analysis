@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#MIMC /PhysioNet patient data  (never commit) data/
+*.csv
+*.csv.gz
+
