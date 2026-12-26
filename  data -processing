@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyNMwox0PFEDyyKZukDWcbTL",
+      "authorship_tag": "ABX9TyNQ4S+kSmwca+S6+afI0gey",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -24,6 +24,31 @@
       },
       "source": [
         "<a href=\"https://colab.research.google.com/github/reem366/icu_septic_shock_analysis/blob/main/%20data%20-processing\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "48430495",
+        "outputId": "95ae0055-cfca-42da-e955-77670b3e6121"
+      },
+      "source": [
+        "from google.colab import drive\n",
+        "# Force remount Google Drive to refresh connections and ensure file synchronization\n",
+        "drive.mount('/content/drive', force_remount=True)"
+      ],
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Mounted at /content/drive\n"
+          ]
+        }
       ]
     },
     {
